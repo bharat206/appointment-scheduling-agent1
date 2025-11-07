@@ -1,0 +1,1 @@
+Architecture diagram: conversation flow -> calendly mock -> rag -> booking tool (see README)

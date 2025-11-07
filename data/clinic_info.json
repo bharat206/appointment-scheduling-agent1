@@ -1,0 +1,35 @@
+{
+  "clinic_details": {
+    "location": "123 Health St, Wellness City",
+    "parking": "Free parking behind building",
+    "hours": "Mon-Fri 8:00-18:00, Sat 9:00-13:00"
+  },
+  "insurance": {
+    "providers": [
+      "Blue Cross Blue Shield",
+      "Aetna",
+      "Cigna",
+      "UnitedHealthcare",
+      "Medicare"
+    ],
+    "payment_methods": [
+      "Credit Card",
+      "Debit Card",
+      "Cash",
+      "Insurance"
+    ]
+  },
+  "visit_preparation": {
+    "documents": [
+      "ID",
+      "Insurance Card",
+      "List of medications"
+    ],
+    "first_visit": "Arrive 15 minutes early to fill intake forms"
+  },
+  "policies": {
+    "cancellation": "Please cancel 24 hours in advance",
+    "late_arrival": "Arrive 15 minutes early, late arrivals may be rescheduled",
+    "covid": "Masks optional; follow local guidance"
+  }
+}

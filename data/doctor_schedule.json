@@ -1,0 +1,45 @@
+{
+  "doctor_id": "DR-001",
+  "working_hours": {
+    "mon": [
+      "09:00",
+      "17:00"
+    ],
+    "tue": [
+      "09:00",
+      "17:00"
+    ],
+    "wed": [
+      "09:00",
+      "17:00"
+    ],
+    "thu": [
+      "09:00",
+      "17:00"
+    ],
+    "fri": [
+      "09:00",
+      "17:00"
+    ]
+  },
+  "appointments": [
+    {
+      "date": "2025-11-10",
+      "start_time": "10:00",
+      "end_time": "10:30",
+      "appointment_type": "consultation",
+      "patient": {
+        "name": "Alice"
+      }
+    },
+    {
+      "date": "2025-11-11",
+      "start_time": "14:00",
+      "end_time": "14:15",
+      "appointment_type": "followup",
+      "patient": {
+        "name": "Bob"
+      }
+    }
+  ]
+}
